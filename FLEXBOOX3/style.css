@@ -1,0 +1,16 @@
+.contenedor{
+    display: flex;
+    align-items: stretch;
+    background-color: blueviolet;
+    height: 200px;
+}
+.caja{
+    background-color: rgb(189, 169, 142);
+    color: white;
+    padding: 10.30px;
+    margin: 5px;
+    width: 60px;
+}
+.alto{
+    height: 100px;
+}

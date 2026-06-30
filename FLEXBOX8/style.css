@@ -1,0 +1,19 @@
+.contenedor{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-around;
+    background-color: rgb(54, 3, 3);
+    height: 400px;
+    gap: 10px;
+}
+.item{
+    background-color: rgb(85, 2, 74);
+    color: white;
+    font-size: 1.5rem;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}

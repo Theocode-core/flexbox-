@@ -1,0 +1,12 @@
+.contenedor{
+    display: flex;
+    justify-content: center;
+    background-color: #000000;
+    padding: 20px;
+}
+.caja{
+    background-color:#63145f;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+}

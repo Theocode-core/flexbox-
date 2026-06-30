@@ -1,0 +1,18 @@
+.contenedor{
+    display: flex 2;
+    background-color: rgb(74, 5, 202);
+    padding: 10px;
+}
+.caja{
+    background-color: rgb(168, 72, 72);
+    color: white;
+    padding: 10px;
+    margin: 5px;
+    text-align: center;
+    border-radius: 8px;
+}
+.a{flex: 1;}
+
+.b{flex: 2;}
+
+.c{flex: 1;}
